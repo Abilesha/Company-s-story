@@ -24,10 +24,14 @@ How the direction of this project was set. "Owner" is the person who directed th
 | 18 | "2 of the 7 years" with no context | Why 7, when the history covers 9? | The summary names each year left out and the reason |
 | 19 | "Sales grew between 2016-17 and 2018-19, with a profit reported every year" | Growth was measured from 2016-17, but profit was checked only from 2017-18, so the 2016-17 loss was skipped | Profit is now read for every year the sentence names, including the starting year and one that broke even |
 | 20 | "Less than 10% each year" beside "Sales rose 10%" | The change was 9.7%, rounded up | A change under 10% that would round up to it keeps a decimal. The calculation is the same |
+| 21 | Everything open on the page | Would an owner get the point in a minute? V6 took 12 phone screens and explained the loans three times | Three figures, one row per year, explanations on request. Every warning stays visible with nothing opened |
+| 22 | "After a reported loss in 2019-20, sales rose to the highest reported so far" as the heading | Too long on a phone | "Highest reported sales so far, after a loss in 2019-20". The longer sentence opens the paragraph below it |
+| 23 | "About 61 times as much" | The first accounts may cover less than a full year, and the reader may never open that note | The caution now sits beside every comparison that starts from such a year, for any company |
+| 24 | "See why" jumps to the year | It takes the reader far down the page | A short reason opens in the warning box. Going to the year is a separate link, and keyboard focus goes with it |
 
 Testing 16 showed that the old rule missed the owner's ₹100 crore example unless both neighbouring years were ₹10 crore or less. The rule was rewritten and tested on both odd figures and genuine growth.
 
-Tests for 9 and 10 (`tests/reported.test.tsx`) were written first and seen to fail, then the code was fixed. The same goes for 19 and 20 (`tests/sameYears.test.ts`).
+Tests for 9 and 10 (`tests/reported.test.tsx`) were written first and seen to fail, then the code was fixed. The same goes for 19 and 20 (`tests/sameYears.test.ts`). Tests for 21 to 24 are in `tests/shorter.test.tsx`.
 
 ## Choices made while building
 

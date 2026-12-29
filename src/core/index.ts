@@ -10,3 +10,4 @@ export function storyFromText(text: string, today: string): StoryResult {
   const read = readFile(text)
   return read.ok ? { ok: true, story: buildStory(read.file, today) } : read
 }
+export { highlights, shortFirstYear, shortReason, shortYearNote } from './story/highlights'

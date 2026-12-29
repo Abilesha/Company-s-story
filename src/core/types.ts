@@ -146,6 +146,8 @@ export interface CompanyStory {
   /** Background about the company, only as far as the filings go. */
   details: { label: string; value: string }[]
   headline: string
+  /** The same finding in fewer words, for the top of the page. Same limits, same caveat. */
+  shortHeadline: string
   summary: string
   facts: Fact[]
   latest: StoryYear | null

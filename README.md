@@ -46,6 +46,8 @@ Every push to `main` runs `.github/workflows/deploy.yml`: tests, lint, productio
 - A year with a doubtful figure is treated the same way, and is never used in a comparison.
 - Chapter headings state what the figures show. Labels such as `setback` and `recovery` exist only inside the code, to group years.
 - When some years are left out, the summary says how many and why.
+- Explanations can be folded away, but a warning can't. Every doubtful or missing year is marked with nothing opened.
+- When the first accounts may cover less than a full year, every comparison that starts from them says so.
 - Growth or a fall means a change of 10% or more. A new loss is a setback. Recovery means no loss and sales above the earlier high.
 - No heading suggests an unbroken trend across a year that was left out.
 - With fewer than two comparable years, the page lists the facts and describes no trend.

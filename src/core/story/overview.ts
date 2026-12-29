@@ -5,23 +5,23 @@ import { outcome, type Outcome } from '../finance/outcome'
 import { driftTitle } from './chapters'
 import { changeWords, higherWords } from './sentences'
 
-export interface Overview { headline: string; summary: string; facts: Fact[]; latest: StoryYear | null }
+export interface Overview { headline: string; shortHeadline: string; summary: string; facts: Fact[]; latest: StoryYear | null }
 
 /** The ten-second version. Every branch is chosen by the figures, not by the company. */
 export function overview(years: StoryYear[], filings: Filing[], tellsStory: boolean, highest: HighestSales): Overview {
   const usable = years.filter((y) => y.status === 'comparable')
   const latest = usable.at(-1) ?? null
-  return { headline: headline(years, usable, tellsStory, highest), summary: summary(years, usable, highest), facts: facts(filings, years, latest), latest }
+  return { headline: headline(years, usable, tellsStory, highest), shortHeadline: headline(years, usable, tellsStory, highest, true), summary: summary(years, usable, highest), facts: facts(filings, years, latest), latest }
 }
 
-function headline(years: StoryYear[], usable: StoryYear[], tellsStory: boolean, highest: HighestSales): string {
+function headline(years: StoryYear[], usable: StoryYear[], tellsStory: boolean, highest: HighestSales, short = false): string {
   if (years.length === 0) return 'There is nothing to tell yet'
   if (usable.length === 0) return 'The filings don’t show how this company performed'
   if (!tellsStory) return 'Only one year of accounts can be compared, too few to show a trend'
-  return `${finding(usable, highest)}${caveat(years, highest)}`
+  return `${finding(usable, highest, short)}${caveat(years, highest)}`
 }
 
-function finding(usable: StoryYear[], highest: HighestSales): string {
+function finding(usable: StoryYear[], highest: HighestSales, short: boolean): string {
   const last = usable.at(-1)!
   const peak = usable.reduce((a, b) => (b.revenue! > a.revenue! ? b : a))
   const atHigh = last === highest.best
@@ -36,6 +36,10 @@ function finding(usable: StoryYear[], highest: HighestSales): string {
       : `Sales have fallen from their ${peak.year.label} level`
   }
   if (last.label === 'rebuilding') return `No loss in the latest accounts we could compare, but sales are below their ${peak.year.label} level`
+  if (setbacks.length > 0 && atHigh && short) {
+    const lead = highest.holdsForAllReported ? 'Highest reported sales so far' : highest.higher.length > 0 ? `Sales rose to ${top}` : 'Highest sales of the years we could compare'
+    return `${lead}, after ${setbackWords(setbacks).replaceAll('reported ', '')}`
+  }
   if (setbacks.length > 0) return atHigh
     ? `After ${setbackWords(setbacks)}, sales rose to ${top}`
     : `After ${setbackWords(setbacks)}, sales passed their earlier high, but are now below their ${peak.year.label} level`

@@ -48,7 +48,7 @@ export function App({ initialText = DEFAULT_TEXT }: { initialText?: string }) {
 
 function Story({ story }: { story: CompanyStory }) {
   const labels = useMemo(() => story.years.map((y) => y.year.label), [story])
-  const { active, opened, choose, toggle } = useYearSelection(labels)
+  const { active, opened, choose, toggle, setAll, focusOn } = useYearSelection(labels)
   return (
     <>
       {story.mode === 'empty' ? <div className="solo"><Headline story={story} /><Overview story={story} onChoose={choose} /><CompanyDetails story={story} /></div> : (
@@ -58,7 +58,7 @@ function Story({ story }: { story: CompanyStory }) {
           <Overview story={story} onChoose={choose} />
           <div className="story-side">
             <YearStrip story={story} active={active} onChoose={choose} />
-            <Chapters story={story} active={active} opened={opened} onToggle={toggle} />
+            <Chapters story={story} active={active} opened={opened} onToggle={toggle} onAll={setAll} onUnfold={focusOn} />
             <CompanyDetails story={story} />
           </div>
         </div>

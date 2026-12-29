@@ -71,6 +71,6 @@ pre { margin: 0; overflow-x: auto; font: 14px/1.5 ui-monospace, Menlo, Consolas,
 .foot { padding: 28px var(--gutter) 40px; font-size: 15px; color: var(--soft); }
 @media (max-width: 700px) { .open-file { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 420px) { .topbar .button { font-size: 15px; padding-inline: 11px; } .topbar { gap: 8px; } .brand { gap: 7px; font-size: 16px; } }
-@media (max-width: 350px) { .brand svg { display: none; } }
+@media (max-width: 350px) { .brand svg { display: none; } .brand { font-size: 15px; } .topbar .button { font-size: 14px; padding-inline: 8px; } }
 @media (prefers-reduced-motion: no-preference) { .year, .chart rect, .year-strip button { transition: background-color .2s, border-color .2s; } }
 @media print { .topbar, .year-strip, .sources-toggle, .chart-tools { display: none; } }

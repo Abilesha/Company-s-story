@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { CompanyStory, Issue, LedgerEntry } from '../core'
+import { shortFirstYear, shortYearNote, type CompanyStory, type Issue, type LedgerEntry } from '../core'
 import { count, longDate } from '../core/format'
 import { Source } from './Chapters'
 import { Original } from './Original'
@@ -11,6 +11,8 @@ const ISSUES = 30
 export function DataNotes({ story }: { story: CompanyStory }) {
   const notes = story.issues.filter((i) => i.severity === 'note')
   const { counts } = story
+  const partial = shortFirstYear(story)
+  const caution = (i: Issue) => (partial !== null && i.code === 'large-change' && story.years.some((y) => i.years.includes(y.year.label) && y.comparison?.against.label === partial) ? ` ${shortYearNote(partial)}` : '')
   const parts = [
     { n: counts.used - counts.flagged, label: 'used as filed', cls: 'p-used' },
     { n: counts.flagged, label: 'used, with a warning', cls: 'p-flagged' },
@@ -26,7 +28,7 @@ export function DataNotes({ story }: { story: CompanyStory }) {
         <p className="data-lede">We never correct a figure ourselves. A filing is replaced only by a later one marked as revised. Anything doubtful is still shown as filed, with the reason to check it, but it isn’t compared with other years.</p>
 
         {story.attention.length > 0 && <IssueList title="Check before you rely on it" issues={story.attention} check />}
-        {notes.length > 0 && <IssueList title="Good to know" issues={notes} />}
+        {notes.length > 0 && <IssueList title="Good to know" issues={notes} caution={caution} />}
         {story.issues.length === 0 && counts.total > 0 && <p className="all-clear">We found nothing unusual in this file.</p>}
 
         <h3 id="records">Where every record went</h3>
@@ -47,7 +49,7 @@ export function DataNotes({ story }: { story: CompanyStory }) {
   )
 }
 
-function IssueList({ title, issues, check = false }: { title: string; issues: Issue[]; check?: boolean }) {
+function IssueList({ title, issues, check = false, caution = () => '' }: { title: string; issues: Issue[]; check?: boolean; caution?: (i: Issue) => string }) {
   const [shown, setShown] = useState(ISSUES)
   return (
     <div className={`issues ${check ? 'is-check' : ''}`}>
@@ -56,9 +58,14 @@ function IssueList({ title, issues, check = false }: { title: string; issues: Is
         {issues.slice(0, shown).map((i, n) => (
           <li key={n}>
             <h4><Prose>{i.title}</Prose></h4>
-            {i.items && <ul className="lines">{i.items.map((t) => <li key={t}>{t}</li>)}</ul>}
-            <p><Prose>{i.detail}</Prose></p>
-            <p className="handling"><strong>What we did:</strong> <Prose>{i.handling}</Prose></p>
+            {check && i.items && <ul className="lines">{i.items.map((t) => <li key={t}>{t}</li>)}</ul>}
+            {check && <p><Prose>{i.handling}</Prose></p>}
+            <details className="why">
+              <summary>{check ? 'Why we flagged it' : 'What we found and did'}<span className="sr">: {i.title}</span></summary>
+              {!check && i.items && <ul className="lines">{i.items.map((t) => <li key={t}>{t}</li>)}</ul>}
+              <p><Prose>{i.detail + caution(i)}</Prose></p>
+              {!check && <p className="handling"><strong>What we did:</strong> <Prose>{i.handling}</Prose></p>}
+            </details>
           </li>
         ))}
       </ul>
