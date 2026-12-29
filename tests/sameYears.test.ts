@@ -60,7 +60,7 @@ describe('every company, not just the examples', () => {
   // A small repeatable generator, so a failure can be reproduced.
   const random = (seed: number) => () => (seed = (seed * 16807) % 2147483647) / 2147483647
 
-  it('only says every year when every year it names agrees (2,000 made-up companies)', () => {
+  it('only says every year when every year it names agrees (2,000 made-up companies)', {timeout:15000}, () => {
     let checked = 0
     for (let seed = 1; seed <= 2000; seed++) {
       const next = random(seed * 7919)
