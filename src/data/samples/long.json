@@ -1,0 +1,366 @@
+{
+ "note": "This company and every figure are made up.",
+ "company": "Sri Venkateswara Agro Processing, Cold Storage, Warehousing and General Trading Company of Southern India Private Limited",
+ "filings": [
+  {
+   "id": "T1000",
+   "form": "Accounts",
+   "filed": "1986-10-28",
+   "financial_year": "1985-86",
+   "unit": "lakhs",
+   "revenue": 30,
+   "profit": 2.1
+  },
+  {
+   "id": "T1010",
+   "form": "Accounts",
+   "filed": "1987-10-28",
+   "financial_year": "1986-87",
+   "unit": "lakhs",
+   "revenue": 33.9,
+   "profit": 2.4
+  },
+  {
+   "id": "T1020",
+   "form": "Accounts",
+   "filed": "1988-10-28",
+   "financial_year": "1987-88",
+   "unit": "lakhs",
+   "revenue": 38.3,
+   "profit": 2.7
+  },
+  {
+   "id": "T1030",
+   "form": "Accounts",
+   "filed": "1989-10-28",
+   "financial_year": "1988-89",
+   "unit": "lakhs",
+   "revenue": 43.3,
+   "profit": 3
+  },
+  {
+   "id": "T1040",
+   "form": "Accounts",
+   "filed": "1990-10-28",
+   "financial_year": "1989-90",
+   "unit": "lakhs",
+   "revenue": 48.9,
+   "profit": 3.4
+  },
+  {
+   "id": "T1050",
+   "form": "Accounts",
+   "filed": "1991-10-28",
+   "financial_year": "1990-91",
+   "unit": "lakhs",
+   "revenue": 55.3,
+   "profit": 3.9
+  },
+  {
+   "id": "T1060",
+   "form": "Accounts",
+   "filed": "1992-10-28",
+   "financial_year": "1991-92",
+   "unit": "lakhs",
+   "revenue": 62.5,
+   "profit": 4.4
+  },
+  {
+   "id": "T1070",
+   "form": "Accounts",
+   "filed": "1993-10-28",
+   "financial_year": "1992-93",
+   "unit": "lakhs",
+   "revenue": 70.6,
+   "profit": 4.9
+  },
+  {
+   "id": "T1080",
+   "form": "Accounts",
+   "filed": "1994-10-28",
+   "financial_year": "1993-94",
+   "unit": "lakhs",
+   "revenue": 79.8,
+   "profit": 5.6
+  },
+  {
+   "id": "T1090",
+   "form": "Accounts",
+   "filed": "1995-10-28",
+   "financial_year": "1994-95",
+   "unit": "lakhs",
+   "revenue": 90.1,
+   "profit": 6.3
+  },
+  {
+   "id": "T1100",
+   "form": "Accounts",
+   "filed": "1996-10-28",
+   "financial_year": "1995-96",
+   "unit": "lakhs",
+   "revenue": 101.8,
+   "profit": 7.1
+  },
+  {
+   "id": "T1110",
+   "form": "Accounts",
+   "filed": "1997-10-28",
+   "financial_year": "1996-97",
+   "unit": "lakhs",
+   "revenue": 115.1,
+   "profit": 8.1
+  },
+  {
+   "id": "T1120",
+   "form": "Accounts",
+   "filed": "1998-10-28",
+   "financial_year": "1997-98",
+   "unit": "lakhs",
+   "revenue": 91,
+   "profit": -3.6
+  },
+  {
+   "id": "T1130",
+   "form": "Accounts",
+   "filed": "1999-10-28",
+   "financial_year": "1998-99",
+   "unit": "lakhs",
+   "revenue": 102.9,
+   "profit": -4.1
+  },
+  {
+   "id": "T1140",
+   "form": "Accounts",
+   "filed": "2000-10-28",
+   "financial_year": "1999-00",
+   "unit": "lakhs",
+   "revenue": 116.2,
+   "profit": -4.6
+  },
+  {
+   "id": "T1150",
+   "form": "Accounts",
+   "filed": "2001-10-28",
+   "financial_year": "2000-01",
+   "unit": "lakhs",
+   "revenue": 187.6,
+   "profit": 13.1
+  },
+  {
+   "id": "T1160",
+   "form": "Accounts",
+   "filed": "2002-10-28",
+   "financial_year": "2001-02",
+   "unit": "lakhs",
+   "revenue": 212,
+   "profit": 14.8
+  },
+  {
+   "id": "T1170",
+   "form": "Accounts",
+   "filed": "2003-10-28",
+   "financial_year": "2002-03",
+   "unit": "lakhs",
+   "revenue": 239.6,
+   "profit": 16.8
+  },
+  {
+   "id": "T1180",
+   "form": "Accounts",
+   "filed": "2004-10-28",
+   "financial_year": "2003-04",
+   "unit": "lakhs",
+   "revenue": 270.7,
+   "profit": 18.9
+  },
+  {
+   "id": "T1190",
+   "form": "Accounts",
+   "filed": "2005-10-28",
+   "financial_year": "2004-05",
+   "unit": "lakhs",
+   "revenue": 305.9,
+   "profit": 21.4
+  },
+  {
+   "id": "T1200",
+   "form": "Accounts",
+   "filed": "2006-10-28",
+   "financial_year": "2005-06",
+   "unit": "lakhs",
+   "revenue": 345.7,
+   "profit": 24.2
+  },
+  {
+   "id": "T1210",
+   "form": "Accounts",
+   "filed": "2007-10-28",
+   "financial_year": "2006-07",
+   "unit": "lakhs",
+   "revenue": 390.6,
+   "profit": 27.3
+  },
+  {
+   "id": "T1220",
+   "form": "Accounts",
+   "filed": "2008-10-28",
+   "financial_year": "2007-08",
+   "unit": "lakhs",
+   "revenue": 441.4,
+   "profit": 30.9
+  },
+  {
+   "id": "T1230",
+   "form": "Accounts",
+   "filed": "2009-10-28",
+   "financial_year": "2008-09",
+   "unit": "lakhs",
+   "revenue": 498.8,
+   "profit": 34.9
+  },
+  {
+   "id": "T1240",
+   "form": "Accounts",
+   "filed": "2010-10-28",
+   "financial_year": "2009-10",
+   "unit": "lakhs",
+   "revenue": 563.6,
+   "profit": 39.5
+  },
+  {
+   "id": "T1250",
+   "form": "Accounts",
+   "filed": "2011-10-28",
+   "financial_year": "2010-11",
+   "unit": "lakhs",
+   "revenue": 636.9,
+   "profit": 44.6
+  },
+  {
+   "id": "T1260",
+   "form": "Accounts",
+   "filed": "2012-10-28",
+   "financial_year": "2011-12",
+   "unit": "lakhs",
+   "revenue": 719.7,
+   "profit": 50.4
+  },
+  {
+   "id": "T1270",
+   "form": "Accounts",
+   "filed": "2013-10-28",
+   "financial_year": "2012-13",
+   "unit": "lakhs",
+   "revenue": 610,
+   "profit": -24.4
+  },
+  {
+   "id": "T1280",
+   "form": "Accounts",
+   "filed": "2014-10-28",
+   "financial_year": "2013-14",
+   "unit": "lakhs",
+   "revenue": 689.3,
+   "profit": -27.6
+  },
+  {
+   "id": "T1290",
+   "form": "Accounts",
+   "filed": "2015-10-28",
+   "financial_year": "2014-15",
+   "unit": "lakhs",
+   "revenue": 1038.5,
+   "profit": 72.7
+  },
+  {
+   "id": "T1300",
+   "form": "Accounts",
+   "filed": "2016-10-28",
+   "financial_year": "2015-16",
+   "unit": "lakhs",
+   "revenue": 1173.5,
+   "profit": 82.1
+  },
+  {
+   "id": "T1310",
+   "form": "Accounts",
+   "filed": "2017-10-28",
+   "financial_year": "2016-17",
+   "unit": "lakhs",
+   "revenue": 1326,
+   "profit": 92.8
+  },
+  {
+   "id": "T1320",
+   "form": "Accounts",
+   "filed": "2018-10-28",
+   "financial_year": "2017-18",
+   "unit": "lakhs",
+   "revenue": 1498.4,
+   "profit": 104.9
+  },
+  {
+   "id": "T1330",
+   "form": "Accounts",
+   "filed": "2019-10-28",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 1693.2,
+   "profit": 118.5
+  },
+  {
+   "id": "T1340",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 1913.3,
+   "profit": 133.9
+  },
+  {
+   "id": "T1350",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 2162.1,
+   "profit": 151.3
+  },
+  {
+   "id": "T1360",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 2443.1,
+   "profit": 171
+  },
+  {
+   "id": "T1370",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 2760.7,
+   "profit": 193.2
+  },
+  {
+   "id": "T1380",
+   "form": "Accounts",
+   "filed": "2024-10-28",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 3119.6,
+   "profit": 218.4
+  },
+  {
+   "id": "T1390",
+   "form": "Accounts",
+   "filed": "2025-10-28",
+   "financial_year": "2024-25",
+   "unit": "lakhs",
+   "revenue": 3525.2,
+   "profit": 246.8
+  }
+ ]
+}

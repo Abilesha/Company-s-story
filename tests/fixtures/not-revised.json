@@ -1,0 +1,10 @@
+{
+ "note": "Made-up company. Rebuilt from the owner's description of the first test file.",
+ "company": "Conflict Test Private Limited",
+ "filings": [
+  { "id": "C100", "form": "Accounts", "filed": "2021-10-28", "financial_year": "2020-21", "unit": "lakhs", "revenue": 100, "profit": 8 },
+  { "id": "C110", "form": "Accounts", "filed": "2022-10-27", "financial_year": "2021-22", "unit": "lakhs", "revenue": 120, "profit": 10 },
+  { "id": "C115", "form": "Accounts", "filed": "2022-12-15", "financial_year": "2021-22", "unit": "lakhs", "revenue": 150, "profit": 6, "note": "Not revised" },
+  { "id": "C120", "form": "Accounts", "filed": "2023-10-28", "financial_year": "2022-23", "unit": "lakhs", "revenue": 180, "profit": 15 }
+ ]
+}

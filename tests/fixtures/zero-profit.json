@@ -1,0 +1,8 @@
+{
+ "note": "Made-up company. Rebuilt from the owner's description of the second test file.",
+ "company": "Zero Profit Test Private Limited",
+ "filings": [
+  { "id": "Z100", "form": "Accounts", "filed": "2022-10-28", "financial_year": "2021-22", "unit": "lakhs", "revenue": 100, "profit": 0 },
+  { "id": "Z110", "form": "Accounts", "filed": "2023-10-28", "financial_year": "2022-23", "unit": "lakhs", "revenue": 120, "profit": 0 }
+ ]
+}

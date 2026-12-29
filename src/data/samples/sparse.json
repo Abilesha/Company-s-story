@@ -1,0 +1,33 @@
+{
+ "note": "This company and every figure are made up.",
+ "company": "Two Rivers Private Limited",
+ "filings": [
+  {
+   "id": "T1",
+   "form": "Incorporation",
+   "filed": "2023-06-12",
+   "financial_year": null,
+   "directors": [
+    "Sana Qureshi",
+    "Dev Pillai"
+   ],
+   "capital_inr": 100000
+  },
+  {
+   "id": "T2",
+   "form": "Accounts",
+   "filed": "2024-10-20",
+   "financial_year": "2023-24",
+   "unit": "rupees",
+   "revenue": 640000,
+   "profit": -85000
+  },
+  {
+   "id": "T3",
+   "form": "Annual return",
+   "filed": "2024-11-20",
+   "financial_year": "2023-24",
+   "shareholders": 2
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "This company and every figure are made up.",
+ "company": "Nilgiri Dairy Private Limited",
+ "filings": [
+  {
+   "id": "T990",
+   "form": "Incorporation",
+   "filed": "2018-04-09",
+   "financial_year": null,
+   "directors": [
+    "Latha Menon"
+   ],
+   "capital_inr": 500000
+  },
+  {
+   "id": "T1000",
+   "form": "Accounts",
+   "filed": "2019-10-28",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 42,
+   "profit": 2.1
+  },
+  {
+   "id": "T1010",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 61,
+   "profit": 4
+  },
+  {
+   "id": "T1020",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 88,
+   "profit": 7.2
+  },
+  {
+   "id": "T1030",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 130,
+   "profit": 12
+  },
+  {
+   "id": "T1040",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 171,
+   "profit": 17.5
+  },
+  {
+   "id": "T1050",
+   "form": "Accounts",
+   "filed": "2024-10-28",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 236,
+   "profit": 26
+  }
+ ]
+}

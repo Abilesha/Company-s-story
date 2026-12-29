@@ -1,0 +1,61 @@
+{
+ "note": "This company and every figure are made up.",
+ "company": "Godavari Furniture Private Limited",
+ "filings": [
+  {
+   "id": "T1000",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 310,
+   "profit": 22
+  },
+  {
+   "id": "T1010",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 340,
+   "profit": 25
+  },
+  {
+   "id": "T1020",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 690,
+   "profit": 61
+  },
+  {
+   "id": "T1030",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 385,
+   "profit": 28
+  },
+  {
+   "id": "T1040",
+   "form": "Accounts",
+   "filed": "2024-10-28",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 420,
+   "profit": 33
+  },
+  {
+   "id": "T1025",
+   "form": "Accounts",
+   "filed": "2023-02-14",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 362,
+   "profit": 26,
+   "note": "Revised"
+  }
+ ]
+}

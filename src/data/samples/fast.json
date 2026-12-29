@@ -1,0 +1,62 @@
+{
+ "note": "This company and every figure are made up.",
+ "company": "Deccan Solar Private Limited",
+ "filings": [
+  {
+   "id": "T990",
+   "form": "Incorporation",
+   "filed": "2019-05-20",
+   "financial_year": null,
+   "directors": [
+    "Ira Bose",
+    "Kabir Shah"
+   ],
+   "capital_inr": 100000
+  },
+  {
+   "id": "T1000",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 12,
+   "profit": -4
+  },
+  {
+   "id": "T1010",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 95,
+   "profit": -10
+  },
+  {
+   "id": "T1020",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 420,
+   "profit": 18
+  },
+  {
+   "id": "T1030",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 1650,
+   "profit": 140
+  },
+  {
+   "id": "T1040",
+   "form": "Accounts",
+   "filed": "2024-10-28",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 5200,
+   "profit": 510
+  }
+ ]
+}
